@@ -1,0 +1,6 @@
+2026-01-14 22:36:13,658 - INFO - Mean Survival Rate by Gender:
+2026-01-14 22:36:13,658 - INFO - 
+Sex
+female    0.742038
+male      0.188908
+Name: Survived, dtype: float64

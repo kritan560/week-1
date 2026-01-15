@@ -1,0 +1,34 @@
+2026-01-15 18:43:03,611 - INFO - ===== DATA QUALITY AUDIT STARTED =====
+2026-01-15 18:43:03,621 - INFO - Dataset loaded successfully
+2026-01-15 18:43:03,626 - INFO - Missing values found:
+2026-01-15 18:43:03,626 - INFO - Age: 177
+2026-01-15 18:43:03,626 - INFO - Cabin: 687
+2026-01-15 18:43:03,626 - INFO - Embarked: 2
+2026-01-15 18:43:03,643 - INFO - Age: 11 potential outliers
+2026-01-15 18:43:03,643 - INFO - SibSp: 46 potential outliers
+2026-01-15 18:43:03,644 - INFO - Parch: 213 potential outliers
+2026-01-15 18:43:03,644 - INFO - Fare: 116 potential outliers
+2026-01-15 18:43:03,647 - INFO - Column Data Types:
+2026-01-15 18:43:03,647 - INFO - PassengerId: int64
+2026-01-15 18:43:03,648 - INFO - Survived: int64
+2026-01-15 18:43:03,648 - INFO - Pclass: int64
+2026-01-15 18:43:03,648 - INFO - Name: object
+2026-01-15 18:43:03,648 - INFO - Sex: object
+2026-01-15 18:43:03,648 - INFO - Age: float64
+2026-01-15 18:43:03,648 - INFO - SibSp: int64
+2026-01-15 18:43:03,648 - INFO - Parch: int64
+2026-01-15 18:43:03,648 - INFO - Ticket: object
+2026-01-15 18:43:03,648 - INFO - Fare: float64
+2026-01-15 18:43:03,648 - INFO - Cabin: object
+2026-01-15 18:43:03,649 - INFO - Embarked: object
+2026-01-15 18:43:03,651 - INFO - ===== SUMMARY =====
+2026-01-15 18:43:03,653 - INFO - Missing values summary:
+2026-01-15 18:43:03,653 - INFO - Age: 177
+2026-01-15 18:43:03,654 - INFO - Cabin: 687
+2026-01-15 18:43:03,654 - INFO - Embarked: 2
+2026-01-15 18:43:03,654 - INFO - Outlier summary:
+2026-01-15 18:43:03,655 - INFO - Age: 11 values
+2026-01-15 18:43:03,655 - INFO - SibSp: 46 values
+2026-01-15 18:43:03,656 - INFO - Parch: 213 values
+2026-01-15 18:43:03,656 - INFO - Fare: 116 values
+2026-01-15 18:43:03,657 - INFO - ===== DATA QUALITY AUDIT COMPLETED =====

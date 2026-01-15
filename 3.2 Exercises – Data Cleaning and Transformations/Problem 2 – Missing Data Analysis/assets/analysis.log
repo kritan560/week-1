@@ -1,0 +1,5 @@
+2026-01-09 08:39:26,169 - INFO - Number of missing values in Age column: 177
+2026-01-09 08:39:26,173 - INFO - --- Data Removal Summary ---
+2026-01-09 08:39:26,173 - INFO - Rows before dropping missing Age values: 891
+2026-01-09 08:39:26,174 - INFO - Rows after dropping missing Age values: 714
+2026-01-09 08:39:26,174 - INFO - Percentage of data removed: 19.87%

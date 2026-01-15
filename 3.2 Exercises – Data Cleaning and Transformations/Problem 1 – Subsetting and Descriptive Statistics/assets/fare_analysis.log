@@ -1,0 +1,7 @@
+2026-01-09 08:41:56,136 - INFO - Descriptive Statistics for Fare (First-Class Passengers)
+2026-01-09 08:41:56,136 - INFO - Mean: 84.15
+2026-01-09 08:41:56,136 - INFO - Median: 60.29
+2026-01-09 08:41:56,136 - INFO - Minimum: 0.00
+2026-01-09 08:41:56,136 - INFO - Maximum: 512.33
+2026-01-09 08:41:56,136 - INFO - Standard Deviation: 78.38
+2026-01-09 08:41:56,136 - INFO - Fare analysis completed successfully.

@@ -1,0 +1,7 @@
+2026-01-14 22:38:24,295 - INFO - Survival Rates by Gender and Embarkation Port:
+2026-01-14 22:38:24,302 - INFO - 
+Sex         female      male
+Embarked                    
+C         0.876712  0.305263
+Q         0.750000  0.073171
+S         0.689655  0.174603
